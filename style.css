@@ -178,3 +178,24 @@ footer {
     margin-top: 40px;
     border-top: 3px solid #C9A9E8;
 }
+.lista-grupos {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-grupos li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+    color: #593675;
+    font-weight: bold;
+}
+
+.lista-grupos img {
+    width: 100px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #C9A9E8;
+}
