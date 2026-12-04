@@ -191,10 +191,9 @@ footer {
     color: #593675;
     font-weight: bold;
 }
-
 .lista-grupos img {
-    width: 100px;
-    height: 75px;
+    width: 120px;
+    height: 85px;
     object-fit: cover;
     border-radius: 10px;
     border: 2px solid #C9A9E8;
